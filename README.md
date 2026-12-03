@@ -13,10 +13,10 @@ A 40 x 40 mm, 2-layer FR4 smart relay and in-wall socket controller built around
 | :--- | :--- |
 | Board Dimensions | 40.0 x 40.0 mm (2-layer FR4, 1.6 mm) |
 | Microcontroller | ESP32-C3FH4 (RISC-V, 4 MB flash, 40 MHz crystal) |
-| Antenna | Johanson 2450AT18A100E chip antenna + L2/C4/C5 matching network |
+| Antenna | Johanson 2450AT18A100E chip antenna
 | Power Supply | LNK306DN non-isolated buck (5V rail) + AP2112K-3.3 LDO (3.3V rail) |
 | Input Protection | 5A fuse, 10D471K MOV, 0.1 uF X2 capacitor, 8.2 ohm resistor |
-| Relay Driver | 5V relay (65MB) driven via 2N7002 MOSFET + 1N4148W flyback diode |
+| Relay Driver | 5V relay driven via 2N7002 MOSFET + 1N4148W flyback diode |
 | Programming Header | 6-pin UART/pogo-pad header (3V3, U0TXD, U0RXD, GPIO9, EN, GND) |
 
 ---
