@@ -21,16 +21,6 @@ A 40 x 40 mm, 2-layer FR4 smart relay and in-wall socket controller built around
 
 ---
 
-## Layout Renders
-
-### Top View (F.Cu)
-![Top 3D View](docs/images/top-view.png)
-
-### Bottom View (B.Cu)
-![Bottom 3D View](docs/images/bottom-view.png)
-
----
-
 ## Layout Notes
 
 * **Partitioning:** AC terminals (J1, J5), protection (RV1, C10), rectification, and 400V bulk capacitors sit in the lower section, with the 3.3V LDO, ESP32-C3FH4, and control circuitry in the upper section.
